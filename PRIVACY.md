@@ -23,4 +23,4 @@ This data stays strictly within your browser profile (and your personal browser 
 - **Host Access (`google.com`, `bing.com`, `duckduckgo.com`):** Used exclusively on search results pages to detect domains in your blocklist, apply visual dimming or hiding, and render inline Block/Unblock buttons.
 
 ## Contact
-For questions regarding this policy, please open an issue in this repository or reach out via [apislabs.net](https://apislabs.net).
+For questions regarding this policy, please open an issue in this repository or reach out via [apislabs.net](contact@apislabs.net).
