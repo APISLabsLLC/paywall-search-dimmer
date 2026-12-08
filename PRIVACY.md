@@ -1,4 +1,4 @@
-# Privacy Policy — Paywall Search Dimmer
+# Privacy Policy - Paywall Search Dimmer
 
 **Publisher:** Apis Labs LLC  
 **Effective Date:** December 8, 2026
